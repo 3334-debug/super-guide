@@ -1,0 +1,11 @@
+# Configuration Certifio — copier en `.env` et remplir
+
+# Token du bot Telegram (obtenu via @BotFather sur Telegram)
+# Sans token, l'app tourne en mode local : aucune auth, le PDF est renvoyé en download
+BOT_TOKEN=
+
+# Liste des user IDs Telegram autorisés (séparés par des virgules)
+# Exemple : ALLOWED_IDS=123456789,987654321
+# Si vide ET BOT_TOKEN défini, TOUS les utilisateurs Telegram authentifiés sont acceptés
+# Si BOT_TOKEN vide, ce champ est ignoré
+ALLOWED_IDS=
